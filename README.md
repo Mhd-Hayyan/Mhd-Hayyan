@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Hayyan 👋
 
-<!--
-**Mhd-Hayyan/Mhd-Hayyan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BCA student interested in **AI, software development, and entrepreneurship**. I enjoy understanding how things work, building practical solutions, and exploring ideas at the intersection of technology and business.
 
-Here are some ideas to get you started:
+I'm currently focused on improving my technical skills through hands-on projects while exploring **AI, web development, automation, and product building**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Areas I'm exploring
+
+* Artificial Intelligence & LLMs
+* Software & Web Development
+* Automation
+* Product Development
+* Startups & Entrepreneurship
+* Sales & Business
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/muhammad-hayyan-9b6514407/)
